@@ -1,5 +1,5 @@
 **Intro**
-* [[Why Guard?]]
+* [[Why BASBL?]]
 * [[What people say about Guard]]
 * [[Guard Plugins]]
 * [[Guard alternatives]]

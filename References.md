@@ -4,7 +4,7 @@
 
 :book: **BibTeX**:
 ```
-@article{kleniati2014branchI,
+@article{Kleniati2014:Theory,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical development},
   author={Kleniati, Polyxeni-Margarita and Adjiman, Claire S},
   journal={Journal of Global Optimization},
@@ -26,7 +26,7 @@
 
 :book: **BibTeX**:
 ```
-@article{kleniati2014branchII,
+@article{Kleniati2014:NumericalResults,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results},
   author={Kleniati, Polyxeni-M and Adjiman, Claire S},
   journal={Journal of Global Optimization},
@@ -45,7 +45,7 @@
 
 :book: **BibTeX**:
 ```
-@article{kleniati2015generalization,
+@article{Kleniati2015:Generalization,
   title={A generalization of the Branch-and-Sandwich algorithm: From continuous to mixed-integer nonlinear bilevel problems},
   author={Kleniati, Polyxeni-M and Adjiman, Claire S},
   journal={Computers \& Chemical Engineering},

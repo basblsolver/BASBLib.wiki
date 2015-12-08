@@ -6,6 +6,7 @@ Authors: Polyxeni-Margarita Kleniati, [Claire S. Adjiman](www.imperial.ac.uk/peo
 
 http://dx.doi.org/10.1007/s10898-013-0121-7
 
+:book: **BibTeX**:
 ````latex
 @article{kleniati2014branch,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical development},

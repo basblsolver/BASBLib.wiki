@@ -26,7 +26,7 @@ http://dx.doi.org/10.1007/s10898-013-0121-7
 
 ###### Journal Article published 10 Jan 2014 in Journal of Global Optimization volume 60 issue 3 on pages 459 to 481
 
-Authors: Polyxeni-M. Kleniati, [Claire S. Adjiman](www.imperial.ac.uk/people/c.adjiman)
+Authors: Polyxeni-M. Kleniati, [Claire S. Adjiman](http://www.imperial.ac.uk/people/c.adjiman "Prof Claire S. Adjiman Homepage")
 
 http://dx.doi.org/10.1007/s10898-013-0120-8 
 

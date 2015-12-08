@@ -1,4 +1,4 @@
-![](https://github.com/basblsolver/test-problems/blob/8e54e322856cbc23dc341959181a81e18367d6c0/images/BASBL-logo-landscape.png)
+![](https://github.com/basblsolver/test-problems/blob/master/images/BASBL-logo-landscape.png)
 
 ### For nonconvex bilevel programming problems.
 ---

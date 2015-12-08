@@ -1,6 +1,6 @@
 #### 1. Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical development
 
-###### Journal Article published 10 Jan 2014 in Journal of Global Optimization volume 60 issue 3 on pages 425 to 458
+###### Journal Article published 10 Jan 2014 in [Journal of Global Optimization](http://www.springer.com/mathematics/journal/10898) volume 60 issue 3 on pages 425 to 458
 
 Authors: Polyxeni-Margarita Kleniati, [Claire S. Adjiman](http://www.imperial.ac.uk/people/c.adjiman "Prof Claire S. Adjiman Homepage")
 

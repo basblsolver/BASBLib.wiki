@@ -1,5 +1,5 @@
 Welcome to the test-problems wiki!
-# ![minotaur logo](http://www.mcs.anl.gov/research/projects/minotaur/nightly/doxygen/small.jpg) Minotaur-src 
+# ![BASBL logo](http://www.mcs.anl.gov/research/projects/minotaur/nightly/doxygen/small.jpg) Minotaur-src 
 
 [TOC]
 

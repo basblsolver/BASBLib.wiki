@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Why BASBL?]]
 * [[What people say about Guard]]
-* [[Guard Plugins]]
+* [[Summary]]
 * [[References]]
 
 **Installation**

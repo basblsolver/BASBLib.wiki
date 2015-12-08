@@ -1,4 +1,4 @@
-### 1. Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical development
+#### 1. Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical developmen
 
 ###### Journal Article published 10 Jan 2014 in Journal of Global Optimization volume 60 issue 3 on pages 425 to 458
 
@@ -21,14 +21,15 @@ http://dx.doi.org/10.1007/s10898-013-0121-7
 
 ***
 
-### Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results
+#### 2. Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results
 
 ###### Journal Article published 10 Jan 2014 in Journal of Global Optimization volume 60 issue 3 on pages 459 to 481
 
-Authors: Polyxeni-M. Kleniati, Claire S. Adjiman
+Authors: Polyxeni-M. Kleniati, [Claire S. Adjiman](www.imperial.ac.uk/people/c.adjiman)
 
 http://dx.doi.org/10.1007/s10898-013-0120-8 
 
+:book: **BibTeX**:
 ````latex
 @article{kleniati2014branch,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results},

@@ -2,7 +2,7 @@
 ###### Journal Article published 10 Jan 2014 in Journal of Global Optimization volume 60 issue 3 on pages 425 to 458. http://dx.doi.org/10.1007/s10898-013-0121-7
 **Authors**: Polyxeni-Margarita Kleniati, [Claire S. Adjiman](http://www.imperial.ac.uk/people/c.adjiman "Prof Claire S. Adjiman Homepage")
 
-:book: **BibTeX** entry:
+:page_facing_up: **BibTeX** entry:
 ```
 @article{Kleniati2014:Theory,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part I: Theoretical development},
@@ -24,7 +24,7 @@
 
 **Authors**: Polyxeni-M. Kleniati, [Claire S. Adjiman](http://www.imperial.ac.uk/people/c.adjiman "Prof Claire S. Adjiman Homepage")
 
-:book: **BibTeX** entry:
+:page_facing_up: **BibTeX** entry:
 ```
 @article{Kleniati2014:NumericalResults,
   title={Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results},
@@ -43,7 +43,7 @@
 
 **Authors**: Polyxeni-M. Kleniati, [Claire S. Adjiman](http://www.imperial.ac.uk/people/c.adjiman "Prof Claire S. Adjiman Homepage")
 
-:book: **BibTeX** entry:
+:page_facing_up: **BibTeX** entry:
 ```
 @article{Kleniati2015:Generalization,
   title={A generalization of the Branch-and-Sandwich algorithm: From continuous to mixed-integer nonlinear bilevel problems},

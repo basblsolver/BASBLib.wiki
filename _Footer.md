@@ -1,0 +1,3 @@
+This program shows that merely replacing the inner program with its constraints does not lead to a
+convergent lower bound. The inner program has the unique optimal solution y = 1 and, therefore, the bilevel program (my 0 1 01) has the unique feasible point and unique global minimum y = 1. The inner program is linear and, therefore, the KKT conditions are both necessary and sufficient for a minimum. At the optimal
+solution, the KKT multiplier associated with the constraint y ≤ 1 is equal to 1 and, therefore, any µmax > 1 can be used

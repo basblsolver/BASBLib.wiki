@@ -1,4 +1,4 @@
-#### Description of the bilevel test problems
+#### Properties of the bilevel test problems
 
 | Label         | Source           |  _n_  |  _m_  |  _F*_  |  _f*_  |  (__x*__,__y*__)  |
 | :------------ |:-----------------|:-----:|:-----:|:-------|:-------|:------------------|

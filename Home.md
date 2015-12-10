@@ -1,7 +1,11 @@
-![](https://github.com/basblsolver/test-problems/blob/master/images/BASBL-logo-landscape.png)
+### A Test Set of Nonconvex Bilevel Problems 
+> Used to test Branch-And-Sandwich BiLevel ( [BASBL](https://github.com/basblsolver/manual/wiki) ) solver
 
-### For nonconvex bilevel programming problems.
+This wiki provides:
+* The formulation of the problems and brief analysis of the feasible set and how the optimal solution can be obtained. 
+* Helpful illustrations of the objective functions and geometry of the problems
+
+[![DOI](https://zenodo.org/badge/19541/basblsolver/test-problems.svg)](https://zenodo.org/badge/latestdoi/19541/basblsolver/test-problems)
+
 ---
-
-Welcome to the **B**ranch-**A**nd-**S**andwich **B**i**L**evel (`BASBL`) solver wiki. 
-> Please choose your topic from the sidebar on the right.
+> Choose bilevel instance from the sidebar on the right.

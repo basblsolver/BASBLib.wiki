@@ -30,7 +30,8 @@
 | [mb_5_5_02v](mb_5_5_02v)   | Example 4    [2] |   5   |   5   | -10.000| -3.100 | (1,-1,-1,-1,-1,-1,1,-1,-1,1) |
 
 ### Errata List for [(Mitsos and Barton, 2007)](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
-- P. 25, _Example_ 3.18: Outer objective function should be ![](http://bit.ly/1mshOnp)
+- P. 25, _Example_ 3.18: Outer objective function should be ![](http://www.sciweavers.org/download/Tex2Img_1451830045.jpg)
+
 - []
 
 ###  References

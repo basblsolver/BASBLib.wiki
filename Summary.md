@@ -30,7 +30,8 @@
 | [mb_5_5_02v](mb_5_5_02v)   | Example 4    [2] |   5   |   5   | -10.000| -3.100 | (1,-1,-1,-1,-1,-1,1,-1,-1,1) |
 
 ### Errata List for [(Mitsos and Barton, 2007)](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
-- P. 25, _Example_ 3.18: Outer objective function should be <img src="http://www.sciweavers.org/tex2img.php?eq=%24x%5E2%20%2B%20y%5E2%24&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="$x^2 + y^2$" width="61" height="22">
+- P. 25, _Example_ 3.18: Should be <img src="http://bit.ly/1R8PoLR" align="center" border="0" alt="$\mu_{max} \ge 2$" width="76" height="19">
+- P. 25, _Example_ 3.18: Outer objective function should be <img src="http://bit.ly/1mY6jUL" align="center" border="0" alt="$x^2 + y^2$" width="61" height="20">
 
 - []
 

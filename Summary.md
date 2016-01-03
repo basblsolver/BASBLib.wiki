@@ -29,12 +29,6 @@
 | [mb_2_3_02](mb_2_3_02)     | Example 3.26 [1] |   2   |   3   | -2.350 | -2.000 | (-1,-1,1,+/-1,-0.707) |
 | [mb_5_5_02v](mb_5_5_02v)   | Example 4    [2] |   5   |   5   | -10.000| -3.100 | (1,-1,-1,-1,-1,-1,1,-1,-1,1) |
 
-### Errata List for [(Mitsos and Barton, 2007)](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
-- P. 25, _Example_ 3.18: Should be <img src="http://bit.ly/1R8PoLR" align="center" border="0" alt="$\mu_{max} \ge 2$" width="76" height="19">
-- P. 25, _Example_ 3.18: Outer objective function should be <img src="http://bit.ly/1mY6jUL" align="center" border="0" alt="$x^2 + y^2$" width="61" height="20">
-
-- []
-
 ###  References
 1. [A. Mitsos and P.I. Barton. A Test Set for Bilevel Programs, Tech. Report, Massachusetts Institute of Technology, 2007.](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 2. [Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results](http://link.springer.com/article/10.1007%2Fs10898-013-0120-8)

@@ -2,6 +2,7 @@
 [[Home]]
 * [[Summary]]
 * [[Errata List]]
+* [[Citation]]
 
 **Test Problems**
 * [[mb_0_1_01]] 

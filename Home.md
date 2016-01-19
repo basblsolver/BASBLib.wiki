@@ -6,3 +6,6 @@ This __wiki__ provides:
 * Helpful illustrations of the objective functions and geometry of the problems
 
 > Choose bilevel instance from the sidebar on the right.
+
+
+If you are interested in `BASBL` solver project, please look for more information [BASBL-sover](https://github.com/basblsolver/home).

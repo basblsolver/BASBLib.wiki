@@ -8,4 +8,4 @@ This __wiki__ provides:
 > Choose bilevel instance from the sidebar on the right.
 
 
-If you are interested in `BASBL` solver project, for more information look at [BASBL-sover](https://github.com/basblsolver/home) main repository.
+__If you are interested in `BASBL` solver project, for more information look at [BASBL-sover](https://github.com/basblsolver/home) repository__.

@@ -1,7 +1,7 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   vfip_1996_1.mod
+#   vfip_1996_01.mod
 #
 # Source:
 # Visweswaran V., Floudas C.A., Ierapetritou M.G., and Pistikopoulos E.N.,

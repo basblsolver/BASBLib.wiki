@@ -1,7 +1,7 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   mb_2007_2.mod
+#   mb_2007_02.mod
 #
 # Source:
 #   Example 3.2 (mb_0_0_02) from

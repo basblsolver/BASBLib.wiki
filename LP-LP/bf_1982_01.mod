@@ -1,7 +1,7 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   bf_1982_1.mod
+#   bf_1982_01.mod
 #
 # Source Example 1 from:
 # Bard, J. F., & Falk, J. E. (1982).

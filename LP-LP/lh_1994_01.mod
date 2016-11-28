@@ -1,11 +1,11 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   lh_1994.mod
+#   lh_1994_01.mod
 #
 # Source:
-#   From Liu, Y. H., & Hart, S. M. (1994). Characterizing an optimal solution 
-#   to the linear bilevel programming problem. 
+#   From Liu, Y. H., & Hart, S. M. (1994). Characterizing an optimal solution
+#   to the linear bilevel programming problem.
 #   European Journal of Operational Research, 73(1), 164-166.
 #
 # Optimal solution:

@@ -1,11 +1,11 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   cw_1988.mod
+#   cw_1988_01.mod
 #
 # Source:
-#   Clark, P. A., & Westerberg, A. W. (1988). 
-#   A note on the optimality conditions for the bilevel programming problem. 
+#   Clark, P. A., & Westerberg, A. W. (1988).
+#   A note on the optimality conditions for the bilevel programming problem.
 #   Naval Research Logistics (NRL), 35(5), 413-418.
 #
 # Optimal solution:

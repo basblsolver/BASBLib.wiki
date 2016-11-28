@@ -1,7 +1,7 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   b_1991_1.mod
+#   b_1991_01.mod
 #
 # Source: Example 2.2. from:
 # Bard, J. F. (1991). Some properties of the bilevel programming problem.
@@ -9,15 +9,21 @@
 #
 #  Example 8.1.2 in (Bard, 1998)
 #
-# Optimal solution:
-#   F* = -1.0, f* = 0.0 at (x*, y*) = (1.0, 0.0, 0.0)
-#   F* = -1.0, f* = -1.0 at (x*, y*) = (0.0, 0.0, 1.0)
+# Optimal solutions:
+#   F* = -1.000
+#   f* = 0.000
+#   x* = 1.000
+#   y* = (0.000, 0.000)
+#
+#   F* = -1.000
+#   f* = -1.000
+#   x* = 0.000
+#   y* = (0.000, 1.000)
 #
 # ---------------------------- Problem Properties ------------------------------
-#                        Outer      Inner
+#                   n       m       #G     #H       #g      #h
 # ------------------------------------------------------------------------------
-# Number of variables:   1          2
-# Number of constraints: 0          3
+#                   1       2       0       0       3       0
 # ==============================================================================
 var x >= 0, <= 10;         # Outer variable
 var y{1..2} >= 0, <= 10;   # Inner variable

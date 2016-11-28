@@ -1,21 +1,23 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   aw_1990.mod
+#   aw_1990_01.mod
 #
-# Source:
-# Anandalingam, G., & White, D. J. (1990). 
-# A solution method for the linear static Stackelberg problem using penalty 
-# functions. IEEE Transactions on Automatic Control, 35(10), 1170-1173.
+# Source: Example from:
+#  Anandalingam, G., & White, D.J. (1990).
+#  A solution method for the linear static Stackelberg problem using penalty
+#  functions. IEEE Transactions on Automatic Control, 35(10), 1170-1173.
 #
 # Optimal solution:
-#   F* = -49.0, f* = 17.0 at (x*, y*) = (16.0, 11.0)
+#   F* = -49.000
+#   f* = 17.000
+#   x* = 16.000
+#   y* = 11.000
 #
 # ---------------------------- Problem Properties ------------------------------
-#                        Outer      Inner
+#                   n       m       #G     #H       #g      #h
 # ------------------------------------------------------------------------------
-# Number of variables:   1          1
-# Number of constraints: 0          5
+#                   1       1       0       0       5       0
 # ==============================================================================
 var x >= 0, <= 50;         # Outer variable
 var y >= 0, <= 50;         # Inner variable

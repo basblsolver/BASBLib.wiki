@@ -1,12 +1,12 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   cw_1990_1.mod
+#   cw_1990_01.mod
 #
 # Source:
 #   From Sect. 3.1. Multiple inner problem maxima from:
-#   Clark, P. A., Westerberg, A. W. (1990). 
-#   Bilevel programming for steady-state chemical process design—I. 
+#   Clark, P. A., Westerberg, A. W. (1990).
+#   Bilevel programming for steady-state chemical process design—I.
 #   fundamentals and algorithms.
 #   Computers & Chemical Engineering, 14(1), 87-97.
 #

@@ -1,9 +1,9 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   b_1998_1.mod
+#   b_1998_01.mod
 #
-# Source: Example 5.1.1 from Bard, J. F. (1998). 
+# Source: Example 5.1.1 from Bard, J. F. (1998).
 #  Practical bilevel optimization: algorithms and applications.
 #  Kluwer Academic Publishers, Dordrecht
 #

@@ -1,7 +1,7 @@
 # ==============================================================================
 # AMPL coding by Remigijus Paulavicius
 # Name:
-#   ct_1982.mod
+#   ct_1982_01.mod
 #
 # Source:
 # Candler, W., & Townsley, R. (1982). A linear two-level programming problem.

@@ -1,0 +1,129 @@
+# ==============================================================================
+#  ************   Generate LINEAR - LINEAR type bilevel problems   ************
+# ==============================================================================
+# Example 3.1 (mb_0_1_01) from: A. Mitsos and P. I. Barton, (2007) A Test Set
+# for Bilevel Programs, Last updated September 19, 2007
+# http://www.researchgate.net/publication/228455291
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model mb_2007_1.mod;
+write gmb_2007_1;
+# ------------------------------------------------------------------------------
+# Example 3.2 (mb_0_1_02) from: A. Mitsos and P. I. Barton, (2007) A Test Set
+# for Bilevel Programs, Last updated September 19, 2007
+# http://www.researchgate.net/publication/228455291
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model mb_2007_2.mod;
+write gmb_2007_2;
+# ------------------------------------------------------------------------------
+# Bilevel problem from:
+#   Clark, P. A., & Westerberg, A. W. (1988).
+#   A note on the optimality conditions for the bilevel programming problem.
+#   Naval Research Logistics (NRL), 35(5), 413-418.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model cw_1988.mod;
+write gcw_1988;
+# ------------------------------------------------------------------------------
+# Bilevel problem from Liu, Y. H., & Hart, S. M. (1994). Characterizing an
+#   optimal solution to the linear bilevel programming problem.
+#   European Journal of Operational Research, 73(1), 164-166.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model lh_1994.mod;
+write glh_1994;
+# ------------------------------------------------------------------------------
+# Source: Example 5.1.1 from Bard, J. F. (1998). 
+#  Practical bilevel optimization: algorithms and applications (Vol. 30).
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model b_1998_1.mod;
+write gb_1998_1;
+# ------------------------------------------------------------------------------
+# Source:
+#  Visweswaran V., Floudas C.A., Ierapetritou M.G., and Pistikopoulos E.N.,
+#  1996, A decomposition-based global optimization approach for solving bi-
+#  level linear and quadratic programs. In Floudas C.A. and Pardalos P.M.
+#  (eds.), State oi the Art in Global Optimization, Nonconvex Optimizatiün
+#  and its Applications, (p. 139), Kluwer Academic Publishers.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model vfip_1996_1.mod;
+write gvfip_1996_1;
+# ------------------------------------------------------------------------------
+# Bilevel problem from:
+# Anandalingam, G., & White, D. J. (1990).
+# A solution method for the linear static Stackelberg problem using penalty
+# functions. IEEE Transactions on Automatic Control, 35(10), 1170-1173.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model aw_1990.mod;
+write gaw_1990;
+# ------------------------------------------------------------------------------
+# Bilevel problem from Sect. 3.1. from: Clark, P. A., Westerberg, A. W. (1990).
+#   Bilevel programming for steady-state chemical process design—I.
+#   fundamentals and algorithms.
+#   Computers & Chemical Engineering, 14(1), 87-97.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model cw_1990_1.mod;
+write gcw_1990_1;
+# ------------------------------------------------------------------------------
+# Example 2.2. from:
+# Bard, J. F. (1991). Some properties of the bilevel programming problem.
+# Journal of optimization theory and applications, 68(2), 371-378.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model b_1991_1.mod;
+write gb_1991_1;
+# ------------------------------------------------------------------------------
+# Example 2 from:
+# Bard, J. F., & Falk, J. E. (1982).
+# An explicit solution to the multi-level programming problem.
+# Computers & Operations Research, 9(1), 77-100.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model bf_1982_2.mod;
+write gbf_1982_2;
+# ------------------------------------------------------------------------------
+# Example 1 from:
+# Bard, J. F., & Falk, J. E. (1982).
+# An explicit solution to the multi-level programming problem.
+# Computers & Operations Research, 9(1), 77-100.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model bf_1982_1.mod;
+write gbf_1982_1;
+# ------------------------------------------------------------------------------
+# Bilevel problem from Candler, W., & Townsley, R. (1982).
+#   A linear two-level programming problem.
+#   Computers & Operations Research, 9(1), 59-76.
+# ------------------------------------------------------------------------------
+reset;
+option presolve 0;
+option auxfiles rc;
+model ct_1982.mod;
+write gct_1982;

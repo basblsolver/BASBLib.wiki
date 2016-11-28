@@ -1,4 +1,4 @@
-### A Library of Nonconvex Bilevel Test Problems 
+### A Library of Bilevel Test Problems 
 ===
 This __wiki__ provides:
 * [[Errata List]] for the test problems taken from [(Mitsos and Barton, 2007)](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)

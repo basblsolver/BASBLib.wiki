@@ -36,7 +36,7 @@
 
  - [**Liu & Hart, 1994**]: [Y.-H. Liu and S. M. Hart, Characterizing an optimal solution to the linear bilevel pro- gramming problem, European Journal of Operational Research, 73 (1994), pp. 164–166](https://doi.org/10.1016/0377-2217(94)90155-4)
 
- - [**Mitsos & Barton, 2007**]: [Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
+ - [**Mitsos & Barton, 2007**]: [A. Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 
  - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
 

@@ -4,12 +4,19 @@
 **Classification**
 
 * [[LP-LP problems]]
+* [[LP-QP problems]]
+* [[LP-NLP problems]]
+* [[QP-QP problems]]
+* [[NLP-NLP problems]]
 * [[Errata List]]
 * [[Citation]]
 
 **LP-LP problems**
 * [[mb_2007_01]]
 * [[mb_2007_02]]
+* [[as_2013_01]]
+* [[aw_1990_01]]
+
 
 **Test Problems**
 * [[mb_0_1_03]]

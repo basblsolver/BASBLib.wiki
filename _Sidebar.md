@@ -3,9 +3,12 @@
 
 **Classification**
 
-* [[LP-LP type problems]]
+* [[LP-LP problems]]
 * [[Errata List]]
 * [[Citation]]
+
+**LP-LP problems**
+* [[mb_2007_031]]
 
 **Test Problems**
 * [[mb_0_1_03]]

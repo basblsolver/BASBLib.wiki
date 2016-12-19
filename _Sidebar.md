@@ -3,7 +3,7 @@
 
 **Classification**
 
-* [[Linear-Linear bilevel problems]]
+* [[LP-LP type problems]]
 * [[Errata List]]
 * [[Citation]]
 

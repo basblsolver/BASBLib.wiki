@@ -8,7 +8,8 @@
 * [[Citation]]
 
 **LP-LP problems**
-* [[mb_2007_031]]
+* [[mb_2007_01]]
+* [[mb_2007_02]]
 
 **Test Problems**
 * [[mb_0_1_03]]

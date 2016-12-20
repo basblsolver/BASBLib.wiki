@@ -8,10 +8,10 @@
 * [[LP-NLP problems]]
 * [[QP-QP problems]]
 * [[NLP-NLP problems]]
-* [[Errata List]]
 * [[Citation]]
 
 **Test Problems**
+* [[Errata List]]
 * [[mb_0_1_03]]
 * [[mb_0_1_04]]
 * [[mb_0_1_05]]

@@ -27,7 +27,7 @@
 
  - [**Mitsos & Barton, 2007**]: [A. Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 
-[Gumus & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791
 [Dempe & Dutta, 2012]: https://doi.org/10.1007/s10107-010-0342-1
+[Gumus & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791
 [Kleniati & Adjiman, 2014]: https://doi.org/10.1007/s10898-013-0120-8
 [Mitsos & Barton, 2007]: https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs

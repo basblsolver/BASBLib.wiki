@@ -31,7 +31,7 @@
 
 - [**Tuy et al., 2007**]: [H. Tuy, A. Migdalas, and N. Hoai-Phuong, A novel approach to bilevel nonlinear programming, Journal of Global Optimization, 38 (2007), pp. 527–554](https://doi.org/10.1007/s10898-006-9093-1)
 
- - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
+- [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
 
 - [**Yezza, 1996**]: [A. Yezza, First-order necessary optimality conditions for general bilevel programming problems, Journal of Optimization Theory and Applications, 89 (1996), pp. 189–219](https://doi.org/10.1007/BF02192648)
 

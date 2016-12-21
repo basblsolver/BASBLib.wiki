@@ -2,10 +2,31 @@
 ===
 
 
-This __wiki__ provides:
-* [[Errata List]] for the test problems taken from [(Mitsos and Barton, 2007)](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
-* The formulation of the problems and brief analysis of the feasible set and how the optimal solution can be obtained. 
-* Helpful illustrations of the objective functions and geometry of the problems
+
+[[LP-LP problems]] | [[LP-QP problems]] | [[LP-NLP problems]] | [[QP-QP problems]] | [[NLP-NLP problems]] |
+------------------ | ------------------ | ------------------- | ------------------ | -------------------- |
+[[mb_2007_01]]     | [[mb_2006_01]]     | [[mb_2007_05]]      | [[y_1996_02]]      | [[b_1998_04]]        |
+[[mb_2007_02]]     | [[mb_2007_04]]     | [[mb_2007_06]]      | [[d_2000_01]]      | [[b_1998_05]]        |
+[[as_2013_01]]     | [[mb_2007_03]]     | [[mb_2007_10]]      | [[cw_1990_02]]     | [[lmp_1987_01]]      |
+[[cw_1988_01]]     | [[b_1991_02]]      | [[mb_2007_11]]      | [[tmh_2007_01]]    | [[mb_2007_12]]       |
+[[lh_1994_01]]     | [[nwj_2016_01]]    | [[mb_2007_13]]      | [[vfip_1996_03]]   | [[mb_2007_14]]       |
+[[b_1998_01]]      | [[vfip_1996_02]]   | [[mb_2007_15]]      | [[sa_1981_01]]     | [[mb_2007_17]]       |
+[[vfip_1996_01]]   |                    | [[mb_2007_16]]      | [[gf_2001_01]]     | [[mb_2007_18]]       |
+[[aw_1990_01]]     |                    | [[ka_2014_01]]      | [[gf_2001_04]]     | [[mb_2007_19]]       |
+[[b_1991_01]]      |                    | [[mb_2007_09]]      | [[b_1998_02]]      | [[mb_2007_20]]       |
+[[cw_1990_01]]     |                    | [[gf_2001_02]]      | [[b_1998_03]]      | [[mb_2007_21]]       |
+[[bf_1982_02]]     |                    | [[gf_2001_05]]      | [[fl_1995_01]]     | [[mb_2007_23]]       |
+[[bf_1982_01]]     |                    | [[dd_2012_02]]      | [[sa_1981_02]]     | [[mb_2007_22]]       |
+[[ct_1982_01]]     |                    | [[gf_2001_03]]      |                    | [[dd_2012_01]]       |
+                   |                    |                     |                    | [[mb_2007_08]]       |
+                   |                    |                     |                    | [[b_1998_07]]        |
+                   |                    |                     |                    | [[a_1999_01]]        |
+                   |                    |                     |                    | [[mb_2007_24]]       |
+                   |                    |                     |                    | [[nwj_2016_02]]      |
+                   |                    |                     |                    | [[nwj_2016_04]]      |
+                   |                    |                     |                    | [[nwj_2016_03]]      |
+                   |                    |                     |                    | [[nwj_2016_05]]      |
+                   |                    |                     |                    | [[ka_2014_02]]       |    
 
 
 __For more information on `BASBL` solver, look at [BASBL sover](https://github.com/basblsolver/home) repository__.

@@ -52,6 +52,7 @@
 [Amouzegar, 1999]: https://doi.org/10.1109/3477.809031
 [Bard, 1998]: https://doi.org/10.1007/978-1-4757-2836-1
 [Dempe & Dutta, 2012]: https://doi.org/10.1007/s10107-010-0342-1
+[Kleniati & Adjiman, 2014]: https://doi.org/10.1007/s10898-013-0120-8
 [Lucchetti et al., 1987]: https://doi.org/10.1080/02331938708843300
 [Mitsos & Barton, 2007]: https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs
 [Nie et al., 2016]: https://arxiv.org/pdf/1508.06985v3.pdf

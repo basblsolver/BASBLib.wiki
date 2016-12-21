@@ -9,9 +9,9 @@
 * [[QP-QP problems]]
 * [[NLP-NLP problems]]
 * [[Citation]]
+* [[Errata List]]
 
 **Test Problems**
-* [[Errata List]]
 * [[mb_0_1_03]]
 * [[mb_0_1_04]]
 * [[mb_0_1_05]]

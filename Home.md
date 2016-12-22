@@ -1,7 +1,7 @@
 ### A Library of Bilevel Test Problems 
 ===
 
-The table below lists all bilevel test problems from the current collection.
+The table below lists all bilevel test problems from the current collection. For the complete information, select the problem.
 
 [[LP-LP problems]] | [[LP-QP problems]] | [[LP-NLP problems]] | [[QP-QP problems]] | [[NLP-NLP problems]] |
 ------------------ | ------------------ | ------------------- | ------------------ | -------------------- |

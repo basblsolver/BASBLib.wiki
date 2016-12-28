@@ -15,6 +15,7 @@
 | [cw_1990_01](cw_1990_01)     | [(Clark & Westerberg, 1990)][Clark & Westerberg, 1990]      |  1    |   2   | 0        |   0    |    3   |   0    |  -13.00   | -4.000  | 5.000             | (4.000, 2.000)                   |
 | [bf_1982_02](bf_1982_02)     | [(Bard & Falk, 1982)][Bard & Falk, 1982]                    |  2    |   2   | 0        |   0    |    3   |   0    |  -3.250   | -4.000  | (2.000, 0.000)    | (1.500, 0.000)                   |
 | [bf_1982_01](bf_1982_01)     | [(Bard & Falk, 1982)][Bard & Falk, 1982]                    |  2    |   3   | 0        |   0    |    3   |   0    |  -26.000  | 3.200   | (0.000, 0.900)    | (0.000, 0.600, 0.400)            |
+| [s_1989_01](s_1989_01)       | [(Savard, 1989)][Savard, 1989]                              |  2    |   3   | 1        |   0    |    3   |   0    |  -14.600  | 0.300   | (0.000, 0.650)    | (0.000, 0.300, 0.000)            |
 | [ct_1982_01](ct_1982_01)     | [(Candler & Townsley, 1982)][Candler & Townsley, 1982]      |  2    |   6   | 0        |   0    |    0   |   3    |  -29.200  | 3.200   | (0.000, 0.900)    | (0.0, 0.6, 0.4, 0.0, 0.0, 0.0)   |
 
 ###  References
@@ -38,8 +39,9 @@
 
  - [**Mitsos & Barton, 2007**]: [A. Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 
- - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
+ - [**Savard, 1989**]: [G. Savard, Contribution à la programmation mathématique à deux niveaux, phd thesis, Ecole Polytechnique de Montréal, Université de Montréal, 1989](https://books.google.co.uk/books/about/Contribution_%C3%A0_la_programmation_math%C3%A9m.html?id=zz0VNAEACAAJ&redir_esc=y)
 
+ - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
 
 
 
@@ -53,4 +55,5 @@
 [Clark & Westerberg, 1990]: https://doi.org/10.1016/0098-1354(90)87007-C
 [Liu & Hart, 1994]: https://doi.org/10.1016/0377-2217(94)90155-4
 [Mitsos & Barton, 2007]: https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs
+[Savard, 1989]: https://books.google.co.uk/books/about/Contribution_%C3%A0_la_programmation_math%C3%A9m.html?id=zz0VNAEACAAJ&redir_esc=y
 [Visweswaran et al., 1996]: https://doi.org/10.1007/978-1-4613-3437-8_10

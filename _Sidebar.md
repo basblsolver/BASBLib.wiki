@@ -10,6 +10,3 @@
 * [[NLP-NLP problems]]
 * [[Citation]]
 * [[Errata List]]
-
-**Test Problems**
-* [[mb_5_5_02v]]

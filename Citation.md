@@ -15,13 +15,3 @@ If you use this library, please cite the following sources:
   url          = {http://dx.doi.org/10.5281/zenodo.44997}
 }
 ```
-* Mitsos, A. and Barton, P.I. [A Test Set for Bilevel Programs](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs) _Tech. Report_, Massachusetts Institute of Technology, 2007.
-
-```
-@misc{mitsos2007test,
-  title     = {A test set for bilevel programs},
-  author    = {Mitsos, Alexander and Barton, Paul I},
-  year      = {2007},
-  publisher = {Technical report, Massachusetts Institute of Technology}
-}
-```

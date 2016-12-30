@@ -12,5 +12,4 @@
 * [[Errata List]]
 
 **Test Problems**
-* [[mb_1_1_06v]]
 * [[mb_5_5_02v]]

@@ -8,7 +8,9 @@
 * [[LP-NLP problems]]
 * [[QP-QP problems]]
 * [[NLP-NLP problems]]
+
+**Related material**
+
 * [[Citation]]
 * [[Errata List]]
-
-**BASBL solver**
+* [[BASBL solver]]

@@ -27,7 +27,7 @@
 
 - [**Gumus & Floudas, 2001**]: [Z. H. Gumus and C. A. Floudas, Global optimization of nonlinear bilevel programming problems, Journal of Global Optimization, 20 (2001), pp. 1–31](https://doi.org/10.1023/A:1011268113791)
 
-- [Shimizu & Aiyoshi, 1981]: [K. Shimizu and E. Aiyoshi, A new computational method for Stackelberg and min-max problems by use of a penalty method, IEEE Transactions on Automatic Control, 26 (1981),pp. 460–466](https://doi.org/10.1109/TAC.1981.1102607)
+- [**Shimizu & Aiyoshi, 1981**]: [K. Shimizu and E. Aiyoshi, A new computational method for Stackelberg and min-max problems by use of a penalty method, IEEE Transactions on Automatic Control, 26 (1981),pp. 460–466](https://doi.org/10.1109/TAC.1981.1102607)
 
 - [**Tuy et al., 2007**]: [H. Tuy, A. Migdalas, and N. Hoai-Phuong, A novel approach to bilevel nonlinear programming, Journal of Global Optimization, 38 (2007), pp. 527–554](https://doi.org/10.1007/s10898-006-9093-1)
 

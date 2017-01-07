@@ -8,7 +8,7 @@
 | [tmh_2007_01](tmh_2007_01)   | [(Tuy et al., 2007)][Tuy et al., 2007]                      |  1    |   1   | 0        |   0    |    3   |   0    |  22.500   | -4.500  | 1.500             | 4.500                            |
 | [vfip_1996_03](vfip_1996_03) | [(Visweswaran et al., 1996)][Visweswaran et al., 1996]      |  1    |   1   | 0        |   0    |    3   |   0    |  17.000   |  1.000  | 1.000             | 0.000                            |
 | [sa_1981_01](sa_1981_01)     | [(Shimizu & Aiyoshi, 1981)][Shimizu & Aiyoshi, 1981]        |  1    |   1   | 1        |   0    |    1   |   0    |  100.000  |  0.000  | 10.000            | 10.000                           |
-| [gf_2001_01](gf_2001_01)     | [(Gumus & Floudas, 2001)][Gumus & Floudas, 2001]            |  1    |   1   | 1        |   0    |    1   |   0    |  2250.000 | 194.800 | 11.250            | 5.000                            |
+| [sib_1997_01](sib_1997_01)   | [(Shimizu et al., 1997)][Shimizu et al., 1997]              |  1    |   1   | 1        |   0    |    1   |   0    |  2250.000 | 194.800 | 11.250            | 5.000                            |
 | [gf_2001_04](gf_2001_04)     | [(Gumus & Floudas, 2001)][Gumus & Floudas, 2001]            |  1    |   1   | 3        |   0    |    0   |   0    |  9.000    |  0.000  | 3.000             | 5.000                            |
 | [b_1998_02](b_1998_02)       | [(Bard, 1998)][Bard, 1998]                                  |  2    |   1   | 0        |   0    |    0   |   0    |  0.000    | -0.900  | (0.800, 0.200)    | 1.000                            |
 | [b_1998_03](b_1998_03)       | [(Bard, 1998)][Bard, 1998]                                  |  2    |   1   | 0        |   0    |    0   |   0    |  0.000    | -0.320  | (1.000, 0.400)    | 0.800                            |
@@ -29,6 +29,8 @@
 
 - [**Shimizu & Aiyoshi, 1981**]: [K. Shimizu and E. Aiyoshi, A new computational method for Stackelberg and min-max problems by use of a penalty method, IEEE Transactions on Automatic Control, 26 (1981),pp. 460–466](https://doi.org/10.1109/TAC.1981.1102607)
 
+ - [**Shimizu et al., 1997**]: [K. Shimizu, Y. Ishizuka, and J. F. Bard, Nondifferentiable and Two-Level Mathematical Programming, vol. 102, Kluwer Academic Publishers, Boston, 1997](https://doi.org/10.1016/S0377-2217(97)00228-2)
+
 - [**Tuy et al., 2007**]: [H. Tuy, A. Migdalas, and N. Hoai-Phuong, A novel approach to bilevel nonlinear programming, Journal of Global Optimization, 38 (2007), pp. 527–554](https://doi.org/10.1007/s10898-006-9093-1)
 
 - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
@@ -42,6 +44,7 @@
 [Falk & Liu, 1995]: https://doi.org/10.1007/BF01585928
 [Gumus & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791
 [Shimizu & Aiyoshi, 1981]: https://doi.org/10.1109/TAC.1981.1102607
+[Shimizu et al., 1997]: https://doi.org/10.1016/S0377-2217(97)00228-2
 [Tuy et al., 2007]: https://doi.org/10.1007/s10898-006-9093-1
 [Visweswaran et al., 1996]: https://doi.org/10.1007/978-1-4613-3437-8_10
 [Yezza, 1996]: https://doi.org/10.1007/BF02192648

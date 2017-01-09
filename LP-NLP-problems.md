@@ -13,7 +13,7 @@
 | [ka_2014_01](ka_2014_01)     | [(Kleniati & Adjiman, 2014)][Kleniati & Adjiman, 2014]      |  1    |   1   | 0        |   0    |    0   |   0    |  -1.000   | 0.000   | 0.000             | 1.0000                           |
 | [mb_2007_09](mb_2007_09)     | [(Mitsos & Barton, 2007)][Mitsos & Barton, 2007]            |  1    |   1   | 1        |   0    |    0   |   0    |  -1.000   | -1.000  | -1.000            | -1.000                           |
 | [fz_1998_01](fz_1998_01)     | [(Floudas & Zlobec, 1998)][Floudas & Zlobec, 1998]          |  1    |   2   | 0        |   0    |    2   |   0    |  -1.000   | 1.000   | 1.000             | (0.000, 1.000)                   |
-| [gf_2001_01](gf_2001_01)     | [(Gumus & Floudas, 2001)][Gumus & Floudas, 2001]            |  1    |   2   | 0        |   0    |    2   |   0    |  0.190    | -7.250  | 0.194             | (9.970, 10.000)                  |
+| [gf_2001_01](gf_2001_01)     | [(Gümüş & Floudas, 2001)][Gümüş & Floudas, 2001]            |  1    |   2   | 0        |   0    |    2   |   0    |  0.190    | -7.250  | 0.194             | (9.970, 10.000)                  |
 | [dd_2012_02](dd_2012_02)     | [(Dempe & Dutta, 2012)][Dempe & Dutta, 2012]                |  2    |   2   | 0        |   1    |    2   |   0    |  -1.000   | 4.000   | (0.707, 0.707)    | (0.000, 1.000)                   |
 | [cg_1999_01](cg_1999_01)     | [(Calvete & Gale, 1999)][Calvete & Gale, 1999]              |  2    |   3   | 0        |   0    |    3   |   0    |  -29.200  | 0.310   | (0.000, 0.900)    | (0.000, 0.600, 0.400)            |
 
@@ -27,7 +27,7 @@
 
  - [**Floudas & Zlobec, 1998**]: [C. A. Floudas and S. Zlobec, Optimality and Duality in Parametric Convex Lexicographic Programming, Springer US, Boston, MA, 1998, pp. 359–379](https://doi.org/10.1007/978-1-4613-0307-7_16)
 
- - [**Gumus & Floudas, 2001**]: [Z. H. Gumus and C. A. Floudas, Global optimization of nonlinear bilevel programming problems, Journal of Global Optimization, 20 (2001), pp. 1–31](https://doi.org/10.1023/A:1011268113791)
+ - [**Gümüş & Floudas, 2001**]: [Z. H. Gümüş and C. A. Floudas, Global optimization of nonlinear bilevel programming problems, Journal of Global Optimization, 20 (2001), pp. 1–31](https://doi.org/10.1023/A:1011268113791)
 
  - [**Kleniati & Adjiman, 2014**]: [P.-M. Kleniati and C. S. Adjiman, Branch-and-Sandwich: a deterministic global optimization algorithm for optimistic bilevel programming problems. Part II: Convergence analysis and numerical results, Journal of Global Optimization, 60 (2014), pp. 459–481](https://doi.org/10.1007/s10898-013-0120-8)
 
@@ -36,6 +36,6 @@
 [Calvete & Gale, 1999]: https://doi.org/10.1016/S0377-2217(98)00078-2
 [Dempe & Dutta, 2012]: https://doi.org/10.1007/s10107-010-0342-1
 [Floudas & Zlobec, 1998]: https://doi.org/10.1007/978-1-4613-0307-7_16
-[Gumus & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791
+[Gümüş & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791
 [Kleniati & Adjiman, 2014]: https://doi.org/10.1007/s10898-013-0120-8
 [Mitsos & Barton, 2007]: https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs

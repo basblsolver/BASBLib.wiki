@@ -15,10 +15,14 @@
 | [fz_1998_01](fz_1998_01)     | [(Floudas & Zlobec, 1998)][Floudas & Zlobec, 1998]          |  1    |   2   | 0        |   0    |    2   |   0    |  -1.000   | 1.000   | 1.000             | (0.000, 1.000)                   |
 | [gf_2001_05](gf_2001_05)     | [(Gumus & Floudas, 2001)][Gumus & Floudas, 2001]            |  1    |   2   | 0        |   0    |    2   |   0    |  0.190    | -7.250  | 0.194             | (9.970, 10.000)                  |
 | [dd_2012_02](dd_2012_02)     | [(Dempe & Dutta, 2012)][Dempe & Dutta, 2012]                |  2    |   2   | 0        |   1    |    2   |   0    |  -1.000   | 4.000   | (0.707, 0.707)    | (0.000, 1.000)                   |
-| [gf_2001_03](gf_2001_03)     | [(Gumus & Floudas, 2001)][Gumus & Floudas, 2001]            |  2    |   3   | 0        |   0    |    3   |   0    |  -29.200  | 0.310   | (0.000, 0.900)    | (0.000, 0.600, 0.400)            |
+| [cg_1999_01](cg_1999_01)     | [(Calvete & Gale, 1999)][Calvete & Gale, 1999]              |  2    |   3   | 0        |   0    |    3   |   0    |  -29.200  | 0.310   | (0.000, 0.900)    | (0.000, 0.600, 0.400)            |
 
 
 ###  References
+
+
+ - [**Calvete & Gale, 1999**]: [H. I. Calvete and C. Gale ́, The bilevel linear/linear fractional programming problem, Eu- ropean Journal of Operational Research, 114 (1999), pp. 188–197](https://doi.org/10.1016/S0377-2217(98)00078-2)
+
  - [**Dempe & Dutta, 2012**]: [S. Dempe and J. Dutta, Is bilevel programming a special case of a mathematical program with complementarity constraints?, Mathematical Programming, 131 (2012), pp. 37–48](https://doi.org/10.1007/s10107-010-0342-1)
 
  - [**Floudas & Zlobec, 1998**]: [C. A. Floudas and S. Zlobec, Optimality and Duality in Parametric Convex Lexicographic Programming, Springer US, Boston, MA, 1998, pp. 359–379](https://doi.org/10.1007/978-1-4613-0307-7_16)
@@ -29,6 +33,7 @@
 
  - [**Mitsos & Barton, 2007**]: [A. Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 
+[Calvete & Gale, 1999]: https://doi.org/10.1016/S0377-2217(98)00078-2
 [Dempe & Dutta, 2012]: https://doi.org/10.1007/s10107-010-0342-1
 [Floudas & Zlobec, 1998]: https://doi.org/10.1007/978-1-4613-0307-7_16
 [Gumus & Floudas, 2001]: https://doi.org/10.1023/A:1011268113791

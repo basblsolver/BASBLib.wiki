@@ -13,4 +13,4 @@
 
 * [[Citation]]
 * [[Errata List]]
-* [[BASBL solver]]
+* [BASBL solver's homepage](http://basblsolver.github.io/home/)

@@ -25,7 +25,7 @@
 
 - [**Falk & Liu**, 1995]: [J. E. Falk and J. Liu, On bilevel programming, part I: general nonlinear cases, Mathematical Programming, 70 (1995), pp. 47–72](https://doi.org/10.1007/BF01585928)
 
- - [**Sahin & Ciric, 1998**]: [K. H. Sahin and A. R. Ciric, A dual temperature simulated annealing approach for solvingbilevel programming problems, Computers & chemical engineering, 23 (1998), pp. 11–25](https://doi.org/10.1016/S0098-1354(98)00267-1)
+- [**Sahin & Ciric, 1998**]: [K. H. Sahin and A. R. Ciric, A dual temperature simulated annealing approach for solvingbilevel programming problems, Computers & chemical engineering, 23 (1998), pp. 11–25](https://doi.org/10.1016/S0098-1354(98)00267-1)
 
 - [**Shimizu & Aiyoshi, 1981**]: [K. Shimizu and E. Aiyoshi, A new computational method for Stackelberg and min-max problems by use of a penalty method, IEEE Transactions on Automatic Control, 26 (1981),pp. 460–466](https://doi.org/10.1109/TAC.1981.1102607)
 

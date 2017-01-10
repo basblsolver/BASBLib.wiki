@@ -1,4 +1,4 @@
-### A Library of Bilevel Test Problems 
+### A Library of Bilevel Test Problems
 ===
 
 The table below lists all bilevel test problems from the current collection. For the complete information, select the problem.
@@ -9,7 +9,7 @@ The table below lists all bilevel test problems from the current collection. For
 [[mb_2007_02]]     | [[mb_2007_04]]     | [[mb_2007_06]]      | [[d_2000_01]]      | [[b_1998_05]]        |
 [[as_2013_01]]     | [[mb_2007_03]]     | [[mb_2007_10]]      | [[cw_1990_02]]     | [[lmp_1987_01]]      |
 [[cw_1988_01]]     | [[b_1991_02]]      | [[mb_2007_11]]      | [[tmh_2007_01]]    | [[mb_2007_12]]       |
-[[lh_1994_01]]     | [[nwj_2016_01]]    | [[mb_2007_13]]      | [[vfip_1996_03]]   | [[mb_2007_14]]       |
+[[lh_1994_01]]     | [[nwj_2016_01]]    | [[mb_2007_13]]      | [[b_1988_01]]      | [[mb_2007_14]]       |
 [[b_1998_01]]      | [[as_1984_01]]     | [[mb_2007_15]]      | [[sa_1981_01]]     | [[mb_2007_17]]       |
 [[vfip_1996_01]]   |                    | [[mb_2007_16]]      | [[sib_1997_01]]    | [[mb_2007_18]]       |
 [[aw_1990_01]]     |                    | [[ka_2014_01]]      | [[sc_1998_01]]     | [[mb_2007_19]]       |
@@ -26,7 +26,7 @@ The table below lists all bilevel test problems from the current collection. For
                    |                    |                     |                    | [[nwj_2016_04]]      |
                    |                    |                     |                    | [[nwj_2016_03]]      |
                    |                    |                     |                    | [[nwj_2016_05]]      |
-                   |                    |                     |                    | [[ka_2014_02]]       |    
+                   |                    |                     |                    | [[ka_2014_02]]       |
 
 
 __For more information on `BASBL` solver, look at [BASBL sover](https://github.com/basblsolver/home) repository__.

@@ -6,7 +6,7 @@
 | [d_2000_01](d_2000_01)       | [(Dempe, 2000)][Dempe, 2000]                                |  1    |   1   | 0        |   0    |    2   |   0    |  0.000    | -0.250  | 0.500             | -0.500                           |
 | [cw_1990_02](cw_1990_02)     | [(Clark & Westerberg, 1990)][Clark & Westerberg, 1990]      |  1    |   1   | 0        |   0    |    3   |   0    |  5.000    |  4.000  | 1.000             | 3.000                            |
 | [tmh_2007_01](tmh_2007_01)   | [(Tuy et al., 2007)][Tuy et al., 2007]                      |  1    |   1   | 0        |   0    |    3   |   0    |  22.500   | -4.500  | 1.500             | 4.500                            |
-| [b_1988_01](b_1988_01) | [(Bard, 1988)][Bard, 1988]      |  1    |   1   | 0        |   0    |    3   |   0    |  17.000   |  1.000  | 1.000             | 0.000                            |
+| [b_1988_01](b_1988_01) | [(Bard, 1988)][Bard, 1988]                                        |  1    |   1   | 0        |   0    |    3   |   0    |  17.000   |  1.000  | 1.000             | 0.000                            |
 | [sa_1981_01](sa_1981_01)     | [(Shimizu & Aiyoshi, 1981)][Shimizu & Aiyoshi, 1981]        |  1    |   1   | 1        |   0    |    1   |   0    |  100.000  |  0.000  | 10.000            | 10.000                           |
 | [sib_1997_01](sib_1997_01)   | [(Shimizu et al., 1997)][Shimizu et al., 1997]              |  1    |   1   | 1        |   0    |    1   |   0    |  2250.000 | 194.800 | 11.250            | 5.000                            |
 | [sc_1998_01](sc_1998_01)     | [(Sahin & Ciric, 1998)][Sahin & Ciric, 1998]                |  1    |   1   | 3        |   0    |    0   |   0    |  9.000    |  0.000  | 3.000             | 5.000                            |
@@ -16,6 +16,8 @@
 | [sa_1981_02](sa_1981_02)     | [(Shimizu & Aiyoshi, 1981)][Shimizu & Aiyoshi, 1981]        |  2    |   2   | 2        |   0    |    0   |   0    |  225.000  | 100.000 | (20.000, 5.000)   | (10.000, 5.000)                  |
 
 ###  References
+
+ - [**Bard, 1988**]: [J. F. Bard, Convex two-level optimization, Mathematical Programming, 40 (1988), pp. 15–27](https://doi.org/10.1007/BF01580720)
 
  - [**Bard, 1998**]: [J. F. Bard, Practical Bilevel Optimization, vol. 30 of Nonconvex Optimization and Its Applications, Springer US, 1998](https://doi.org/10.1007/978-1-4757-2836-1)
 
@@ -36,6 +38,7 @@
 - [**Yezza, 1996**]: [A. Yezza, First-order necessary optimality conditions for general bilevel programming problems, Journal of Optimization Theory and Applications, 89 (1996), pp. 189–219](https://doi.org/10.1007/BF02192648)
 
 
+[Bard, 1988]: https://doi.org/10.1007/BF01580720
 [Bard, 1998]: https://doi.org/10.1007/978-1-4757-2836-1
 [Clark & Westerberg, 1990]: https://doi.org/10.1016/0098-1354(90)87007-C
 [Dempe, 2000]: https://doi.org/10.1023/A:1008735010803

@@ -31,7 +31,7 @@
 
  - [**Candler & Townsley, 1982**]: [W. Candler and R. Townsley, A linear two-level programming problem, Computers & Operations Research, 9 (1982), pp. 59–76](https://doi.org/10.1016/0305-0548(82)90006-5)
 
- - [**Clark & Westerberg, 1988**]: [P. Clark and A. Westerberg, A note on the optimality conditions for the bilevel program- ming problem, Naval Research Logistics (NRL), 35 (1988), pp. 413–418](https://doi.org/10.1002/1520-6750(198810)35:5<413::AID-NAV3220350505>3.0.CO;2-6)
+ - [**Clark & Westerberg, 1988**]: [P. Clark and A. Westerberg, A note on the optimality conditions for the bilevel programming problem, Naval Research Logistics (NRL), 35 (1988), pp. 413–418](https://doi.org/10.1002/1520-6750(198810)35:5<413::AID-NAV3220350505>3.0.CO;2-6)
 
  - [**Clark & Westerberg, 1990**]: [P. A. Clark and A. W. Westerberg, Bilevel programming for steady-state chemical process design-I. fundamentals and algorithms, Computers & Chemical Engineering, 14 (1990), pp. 87–97](https://doi.org/10.1016/0098-1354(90)87007-C)
 

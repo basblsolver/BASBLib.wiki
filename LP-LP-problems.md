@@ -35,7 +35,7 @@
 
  - [**Clark & Westerberg, 1990**]: [P. A. Clark and A. W. Westerberg, Bilevel programming for steady-state chemical process design-I. fundamentals and algorithms, Computers & Chemical Engineering, 14 (1990), pp. 87–97](https://doi.org/10.1016/0098-1354(90)87007-C)
 
- - [**Liu & Hart, 1994**]: [Y.-H. Liu and S. M. Hart, Characterizing an optimal solution to the linear bilevel pro- gramming problem, European Journal of Operational Research, 73 (1994), pp. 164–166](https://doi.org/10.1016/0377-2217(94)90155-4)
+ - [**Liu & Hart, 1994**]: [Y.-H. Liu and S. M. Hart, Characterizing an optimal solution to the linear bilevel programming problem, European Journal of Operational Research, 73 (1994), pp. 164–166](https://doi.org/10.1016/0377-2217(94)90155-4)
 
  - [**Mitsos & Barton, 2007**]: [A. Mitsos and P. I. Barton, A Test Set for Bilevel Programs, 2007. Last updated September 19, 2007](https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs)
 

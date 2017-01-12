@@ -7,7 +7,7 @@
 | [as_2013_01](as_2013_01)     | [(Allende & Still, 2013)][Allende & Still, 2013]            |  1    |   1   | 0        |   0    |    2   |   0    |  0.000    | 0.000   | 0.000             | 0.000                            |
 | [cw_1988_01](cw_1988_01)     | [(Clark & Westerberg, 1988)][Clark & Westerberg, 1988]      |  1    |   1   | 0        |   0    |    3   |   0    |  -37.000  | 14.000  | 19.000            | 14.000                           |
 | [lh_1994_01](lh_1994_01)     | [(Liu & Hart, 1994)][Liu & Hart, 1994]                      |  1    |   1   | 0        |   0    |    3   |   0    |  -16.000  | 4.000   | 4.000             | 4.000                            |
-| [b_1998_01](b_1998_01)       | [(Bard, 1998)][Bard, 1998]                                  |  1    |   1   | 0        |   0    |    4   |   0    |  -12.000  | 4.000   | 4.000             | 4.000                            |
+| [sib_1997_02](sib_1997_02)   | [(Shimizu et al., 1997)][Shimizu et al., 1997]              |  1    |   1   | 0        |   0    |    4   |   0    |  -12.000  | 4.000   | 4.000             | 4.000                            |
 | [vfip_1996_01](vfip_1996_01) | [(Visweswaran et al., 1996)][Visweswaran et al., 1996]      |  1    |   1   | 0        |   0    |    4   |   0    |  3.111    | -6.667  | 0.889             | 2.222                            |
 | [aw_1990_01](aw_1990_01)     | [(Anandalingam & White, 1990)][Anandalingam & White, 1990]  |  1    |   1   | 0        |   0    |    5   |   0    |  -49.00   | 17.000  | 16.000            | 11.000                           |
 | [b_1991_01](b_1991_01)       | [(Bard, 1991)][Bard, 1991]                                  |  1    |   2   | 0        |   0    |    3   |   0    |  -1.000   | 0.000   | 1.000             | (0.000, 0.000)                   |
@@ -25,8 +25,6 @@
 
  - [**Bard, 1991**]: [J. F. Bard, Some properties of the bilevel programming problem, *Journal of optimization theory and applications*, 68 (1991), pp. 371–378](https://doi.org/10.1007/BF00941574)
 
- - [**Bard, 1998**]: [J. F. Bard, Practical Bilevel Optimization, vol. 30 of Nonconvex Optimization and Its Applications, Springer US, 1998](https://doi.org/10.1007/978-1-4757-2836-1)
-
  - [**Bard & Falk, 1982**]: [J. F. Bard and J. E. Falk, An explicit solution to the multi-level programming problem, Computers & Operations Research, 9 (1982), pp. 77–100](https://doi.org/10.1016/0305-0548(82)90007-7)
 
  - [**Candler & Townsley, 1982**]: [W. Candler and R. Townsley, A linear two-level programming problem, Computers & Operations Research, 9 (1982), pp. 59–76](https://doi.org/10.1016/0305-0548(82)90006-5)
@@ -41,6 +39,8 @@
 
  - [**Savard, 1989**]: [G. Savard, Contribution à la programmation mathématique à deux niveaux, phd thesis, Ecole Polytechnique de Montréal, Université de Montréal, 1989](https://books.google.co.uk/books/about/Contribution_%C3%A0_la_programmation_math%C3%A9m.html?id=zz0VNAEACAAJ&redir_esc=y)
 
+ - [**Shimizu et al., 1997**]: [K. Shimizu, Y. Ishizuka, and J. F. Bard, Nondifferentiable and Two-Level Mathematical Programming, vol. 102, Kluwer Academic Publishers, Boston, 1997](https://doi.org/10.1016/S0377-2217(97)00228-2)
+
  - [**Visweswaran et al., 1996**]: [V. Visweswaran, C. Floudas, M. Ierapetritou, and E. Pistikopoulos, A decomposition-based global optimization approach for solving bilevel linear and quadratic programs, in State of the art in global optimization, Springer, 1996, pp. 139–162](https://doi.org/10.1007/978-1- 4613-3437-8_10)
 
 
@@ -48,7 +48,6 @@
 [Allende & Still, 2013]: https://doi.org/10.1007/s10107-012-0535-x
 [Anandalingam & White, 1990]: https://doi.org/10.1109/9.58565
 [Bard, 1991]: https://doi.org/10.1007/BF00941574
-[Bard, 1998]: https://doi.org/10.1007/978-1-4757-2836-1
 [Bard & Falk, 1982]: https://doi.org/10.1016/0305-0548(82)90007-7
 [Candler & Townsley, 1982]: https://doi.org/10.1016/0305-0548(82)90006-5
 [Clark & Westerberg, 1988]: https://doi.org/10.1002/1520-6750(198810)35:5<413::AID-NAV3220350505>3.0.CO;2-6
@@ -56,4 +55,5 @@
 [Liu & Hart, 1994]: https://doi.org/10.1016/0377-2217(94)90155-4
 [Mitsos & Barton, 2007]: https://www.researchgate.net/publication/228455291_A_test_set_for_bilevel_programs
 [Savard, 1989]: https://books.google.co.uk/books/about/Contribution_%C3%A0_la_programmation_math%C3%A9m.html?id=zz0VNAEACAAJ&redir_esc=y
+[Shimizu et al., 1997]: https://doi.org/10.1016/S0377-2217(97)00228-2
 [Visweswaran et al., 1996]: https://doi.org/10.1007/978-1-4613-3437-8_10

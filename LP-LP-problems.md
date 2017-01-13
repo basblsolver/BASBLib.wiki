@@ -1,4 +1,4 @@
-#### Description of the **linear-linear** type bilevel test problems: data and references
+__Description of the linear-linear type bilevel test problems: data and references__
 
 | Label                        | Source                                                      |  _n_  |  _m_  |  #__G__  | #__H__ | #__g__ | #__h__ |   _F*_    |   _f*_  |       __x*__      |               __y*__             |
 | :--------------------------: |:-----------------------------------------------------------:|:-----:|:-----:|:--------:|:------:|:------:|:------:|:---------:|:-------:|:-----------------:|:--------------------------------:|
@@ -19,6 +19,7 @@
 | [ct_1982_01](ct_1982_01)     | [(Candler & Townsley, 1982)][Candler & Townsley, 1982]      |  2    |   6   | 0        |   0    |    0   |   3    |  -29.200  | 3.200   | (0.000, 0.900)    | (0.0, 0.6, 0.4, 0.0, 0.0, 0.0)   |
 
 ###  References
+
  - [**Allende & Still, 2013**]: [G. B. Allende and G. Still, Solving bilevel programs with the KKT-approach, *Mathematical programming*, 138 (2013), pp. 309–332](https://doi.org/10.1007/s10107-012-0535-x)
 
  - [**Anandalingam & White, 1990**]: [G. Anandalingam and D. White, A solution method for the linear static stackelberg problem using penalty functions, *IEEE Transactions on Automatic Control*, 35 (1990), pp. 1170– 1173](https://doi.org/10.1109/9.58565)

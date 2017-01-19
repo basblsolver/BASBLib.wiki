@@ -20,7 +20,7 @@ The table below lists all bilevel test problems from the current collection. For
 [[s_1989_01]]      |                    | [[cg_1999_01]]      | [[as_1981_01]]     | [[dd_2012_01]]       |
 [[ct_1982_01]]     |                    |                     |                    | [[mb_2007_08]]       |
                    |                    |                     |                    | [[b_1998_07]]        |
-                   |                    |                     |                    | [[a_1999_01]]        |
+                   |                    |                     |                    | [[b_1984_02]]        |
                    |                    |                     |                    | [[mb_2007_24]]       |
                    |                    |                     |                    | [[nwj_2016_02]]      |
                    |                    |                     |                    | [[nwj_2016_04]]      |

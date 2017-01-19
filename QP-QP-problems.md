@@ -31,6 +31,7 @@
  - [A. Yezza, First-order necessary optimality conditions for general bilevel programming problems, Journal of Optimization Theory and Applications, 89 (1996), pp. 189–219](https://doi.org/10.1007/BF02192648)
 
 
+[Aiyoshi & Shimizu, 1981]: https://doi.org/10.1109/TSMC.1981.4308712
 [Bard, 1988]: https://doi.org/10.1007/BF01580720
 [Bard, 1998]: https://doi.org/10.1007/978-1-4757-2836-1
 [Clark & Westerberg, 1990]: https://doi.org/10.1016/0098-1354(90)87007-C
